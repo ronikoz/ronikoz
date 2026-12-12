@@ -1,16 +1,20 @@
-![Ron Kozach — Infrastructure, Networking, Automation. A diagram connects Edge, Core, Lab, and Telemetry.](./assets/network-banner.svg)
+![Ron Kozach — infrastructure, networking, automation, and security. An illustrative network connects edge, core, services, and telemetry.](./assets/network-banner.svg)
 
-I’m a hands-on infrastructure engineer. I troubleshoot networks and systems, build automation for repeatable operations, and use my homelab to test how things fail and recover.
+I’m a hands-on infrastructure engineer. I trace traffic through firewalls and VPNs, troubleshoot Windows and Linux systems, and turn repeatable investigations into scripts and tooling.
 
-## Featured projects
+## Featured build · Atlas-Recon
 
-| Project | What it does |
-| --- | --- |
-| [Atlas-Recon](https://github.com/ronikoz/Atlas-Recon) | Go CLI for LAN discovery and network diagnostics in authorized environments. |
-| [vaultrag](https://github.com/ronikoz/vaultrag) | Local knowledge search with hybrid retrieval and PDF OCR on Windows and Linux. |
+**Network discovery and diagnostics in Go.** Atlas-Recon helps map devices on an authorized LAN and export the topology as Markdown, JSON, or DOT for documentation and analysis.
 
-## What I work with
+[Explore Atlas-Recon →](https://github.com/ronikoz/Atlas-Recon)
 
-- **Networking** · FortiGate, Cisco, VLANs, routing, VPNs, and packet captures
-- **Infrastructure** · Linux, Windows Server, Docker, Proxmox, and Microsoft 365
-- **Automation and security** · Python, PowerShell, Bash, Wazuh, and OpenCTI
+## What I work on
+
+| Area | What I build and troubleshoot |
+| :--- | :--- |
+| **Network engineering** | FortiGate and Cisco environments, VLANs, routing, IPsec, and SIP troubleshooting with packet captures. |
+| **Infrastructure operations** | Windows Server, Microsoft 365, Linux, Docker, and Proxmox. |
+| **Operational automation** | PowerShell, Python, and Bash tooling for evidence collection, reporting, and repeatable admin tasks. |
+| **Security telemetry** | Network visibility, alert triage, and threat intelligence with Suricata, Wazuh, and OpenCTI. |
+
+[Browse public repositories →](https://github.com/ronikoz?tab=repositories)
