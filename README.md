@@ -1,26 +1,42 @@
 ![Ron Kozach — infrastructure, networking, automation, and security. An illustrative network connects edge, core, services, and telemetry.](./assets/network-banner.svg)
 
-I’m a hands-on infrastructure engineer. I trace traffic through firewalls and VPNs, troubleshoot Windows and Linux systems, and turn repeatable investigations into scripts and tooling.
+# Ron Kozach
 
-## Featured build · Atlas-Recon
+**Infrastructure & Network Engineer · Cybersecurity · Automation**
 
-[![Atlas-Recon GitHub stars](https://img.shields.io/github/stars/ronikoz/Atlas-Recon?style=flat-square)](https://github.com/ronikoz/Atlas-Recon/stargazers)
+I troubleshoot complex networks and systems, investigate security and operational issues, and build tools that make infrastructure easier to understand, operate, and maintain. My focus is on practical engineering: from packet captures and firewall policies to reproducible diagnostics and local-first automation.
 
-**Network discovery and diagnostics in Go.** Atlas-Recon helps map devices on an authorized LAN and export the topology as Markdown, JSON, or DOT for documentation and analysis.
+[GitHub repositories](https://github.com/ronikoz?tab=repositories) · [GitRanks profile](https://gitranks.com/profile/ronikoz)
 
-[Explore Atlas-Recon →](https://github.com/ronikoz/Atlas-Recon)
+## Featured projects
+
+### [Atlas-Recon](https://github.com/ronikoz/Atlas-Recon) — Network discovery & diagnostics
+
+Go-based toolkit for authorized network discovery and security assessments, with a command-line interface and local GUI. Discover hosts, investigate DNS, and export LAN topology as Markdown, JSON, or Graphviz DOT for documentation and analysis.
+
+[Quick start](https://github.com/ronikoz/Atlas-Recon#quick-start) · [Architecture](https://github.com/ronikoz/Atlas-Recon#architecture-overview)
+
+### [VaultRAG](https://github.com/ronikoz/vaultrag) — Local knowledge retrieval
+
+Python-based tooling for indexing document directories and querying your own knowledge on Windows and Linux. Supports hybrid search, local Ollama models, PDF OCR and dataset generation.
+
+[Project documentation](https://github.com/ronikoz/vaultrag#readme)
 
 ## What I work on
 
-| Area | What I build and troubleshoot |
+| Area | Technologies and use cases |
 | :--- | :--- |
-| **Network engineering** | FortiGate and Cisco environments, VLANs, routing, IPsec, and SIP troubleshooting with packet captures. |
-| **Infrastructure operations** | Windows Server, Microsoft 365, Linux, Docker, and Proxmox. |
-| **Operational automation** | PowerShell, Python, and Bash tooling for evidence collection, reporting, and repeatable admin tasks. |
-| **Security telemetry** | Network visibility, alert triage, and threat intelligence with Suricata, Wazuh, and OpenCTI. |
+| **Network engineering** | FortiGate, Cisco, VLANs, routing, IPsec, SIP and packet analysis. |
+| **Infrastructure operations** | Windows Server, Microsoft 365, Linux, Docker and Proxmox. |
+| **Operational automation** | PowerShell, Python and Bash for evidence collection, reporting and repeatable administration. |
+| **Security telemetry** | Network visibility, alert triage and threat intelligence with Suricata, Wazuh and OpenCTI. |
 
-[Browse public repositories →](https://github.com/ronikoz?tab=repositories)
+## Engineering interests
 
-## GitHub activity
+- Network observability, infrastructure reliability and incident troubleshooting.
+- Local-first tooling, secure AI integration and knowledge retrieval.
+- Open-source administrative and diagnostic utilities.
 
-[![GitHub followers](https://img.shields.io/github/followers/ronikoz?style=flat-square)](https://github.com/ronikoz?tab=followers)
+## Activity & analytics
+
+[Contribution activity](https://github.com/ronikoz?tab=overview) · [GitRanks — public GitHub analytics](https://gitranks.com/profile/ronikoz)
