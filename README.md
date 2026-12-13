@@ -24,5 +24,3 @@ I’m a hands-on infrastructure engineer. I trace traffic through firewalls and 
 ## GitHub activity
 
 [![GitHub followers](https://img.shields.io/github/followers/ronikoz?style=flat-square)](https://github.com/ronikoz?tab=followers)
-
-[Contribution calendar](https://github.com/ronikoz#contribution-graph)
