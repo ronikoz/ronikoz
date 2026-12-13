@@ -37,4 +37,11 @@ Python-based tooling for indexing document directories and querying your own kno
 
 ## Activity & analytics
 
-[Browse public repositories](https://github.com/ronikoz?tab=repositories) · [Contribution activity](https://github.com/ronikoz?tab=overview) · [GitRanks — public GitHub analytics](https://gitranks.com/profile/ronikoz)
+<a href="https://gitranks.com/profile/ronikoz">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitranks.com/badge/user/ronikoz/profile-card.svg?theme=dark">
+    <img src="https://gitranks.com/badge/user/ronikoz/profile-card.svg?theme=light" alt="Ron Kozach — live GitRanks profile and public GitHub rankings" width="400">
+  </picture>
+</a>
+
+[Browse public repositories](https://github.com/ronikoz?tab=repositories) · [Contribution activity](https://github.com/ronikoz?tab=overview)
