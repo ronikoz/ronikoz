@@ -6,8 +6,6 @@
 
 I troubleshoot complex networks and systems, investigate security and operational issues, and build tools that make infrastructure easier to understand, operate, and maintain. My focus is on practical engineering: from packet captures and firewall policies to reproducible diagnostics and local-first automation.
 
-[GitHub repositories](https://github.com/ronikoz?tab=repositories) · [GitRanks profile](https://gitranks.com/profile/ronikoz)
-
 ## Featured projects
 
 ### [Atlas-Recon](https://github.com/ronikoz/Atlas-Recon) — Network discovery & diagnostics
@@ -39,4 +37,4 @@ Python-based tooling for indexing document directories and querying your own kno
 
 ## Activity & analytics
 
-[Contribution activity](https://github.com/ronikoz?tab=overview) · [GitRanks — public GitHub analytics](https://gitranks.com/profile/ronikoz)
+[Browse public repositories](https://github.com/ronikoz?tab=repositories) · [Contribution activity](https://github.com/ronikoz?tab=overview) · [GitRanks — public GitHub analytics](https://gitranks.com/profile/ronikoz)
