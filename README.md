@@ -37,6 +37,9 @@ Python-based tooling for indexing document directories and querying your own kno
 
 ## Activity & analytics
 
+[![Atlas-Recon stars](https://img.shields.io/github/stars/ronikoz/Atlas-Recon?style=flat-square)](https://github.com/ronikoz/Atlas-Recon/stargazers)
+[![GitHub followers](https://img.shields.io/github/followers/ronikoz?style=flat-square)](https://github.com/ronikoz?tab=followers)
+
 <a href="https://gitranks.com/profile/ronikoz">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://gitranks.com/badge/user/ronikoz/profile-card.svg?theme=dark">
